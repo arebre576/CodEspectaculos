@@ -12,77 +12,19 @@ const defaultConfig = {
 };
 
 const trips = [
-    {
-    id: 39,
-    artist: "HUMBE",
-    tour: "Tour 2026",
-    city: "ARENA CDMX, CDMX",
-    dates: ["03 de Diciembre, 2026", "04 de Diciembre, 2026"],
-    schedules: ["11:30 AM - Parque Juárez", "2:00 PM - Parque Juárez", "10:50 AM - Plaza La Noria", "1:20 PM - Plaza La Noria"],
-    image: "./images/Humbe.jpg",
-    price: 665,
-    originalPrice: 699,
-    includes: [
-      "Viaje redondo",
-      "Bebida y Snack",
-      "Coordinador de viaje",
-      "Seguro de viaje",
-      "Gafete Conmemorativo",
-    ],
-    spots: 20,
-  },
-  {
-    id: 40,
-    artist: "CAIFANES",
-    tour: "Tour 2026",
-    city: "Palacio de los Deportes, CDMX",
-    dates: [ "5 de Diciembre, 2026"],
-    schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria"],
-    image: "./images/Caifanes.jpg",
-    price: 665,
-    originalPrice: 699,
-    includes: [
-      "Viaje redondo",
-      "Bebida y Snack",
-      "Coordinador de viaje",
-      "Seguro de viaje",
-      "Gafete Conmemorativo",
-    ],
-    spots: 20,
-  },
-  {
-    id: 41,
-    artist: "Knotfest",
-    tour: "Tour 2026",
-    city: "Estadio Fray Nano, CDMX",
-    dates: ["5 de Diciembre, 2026"],
-    schedules: ["10:00 AM - Parque Juárez", "9:20 AM - Plaza La Noria"],
-    image: "./images/Knotfest.jpg",
-    price: 665,
-    originalPrice: 699,
-    includes: [
-      "Viaje redondo",
-      "Bebida y Snack",
-      "Coordinador de viaje",
-      "Seguro de viaje",
-      "Gafete Conmemorativo",
-    ],
-    spots: 20,
-  },
+   
+  
   {
     id: 42,
     artist: "Bruno Mars",
     tour: "Tour 2026",
     city: "Estadio GNP Seguros, CDMX",
     dates: [
-      "3 de Diciembre, 2026",
-      "4 de Diciembre, 2026",
-      "7 de Diciembre, 2026",
-      "8 de Diciembre, 2026",
+  
             "11 de Diciembre, 2026",
 
     ],
-    schedules: ["11:30 AM - Parque Juárez", "1:30 PM - Parque Juárez", "10:50 AM - Plaza La Noria", "12:50 PM - Plaza La Noria"],
+    schedules: [ "1:30 PM - Parque Juárez", "12:50 PM - Plaza La Noria"],
     image: "./images/Bruno.jpg",
     price: 665,
     originalPrice: 699,
@@ -134,7 +76,46 @@ const trips = [
     spots: 20,
   },
   
+  {
+    id: 47,
+    artist: "Mana",
+    tour: "Tour 2026",
+    city: "Estadio GNP, CDMX",
+    dates: ["16 de Diciembre, 2026", "17 de Diciembre, 2026"],
+    schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria"],
+    image: "./images/Mana.jpg",
+    price: 665,
+    originalPrice: 699,
+    includes: [
+      "Viaje redondo",
+      "Bebida y Snack",
+      "Coordinador de viaje",
+      "Seguro de viaje",
+      "Gafete Conmemorativo",
+    ],
+    spots: 20,
+  },
   
+  
+  {
+    id: 50,
+    artist: "Ricardo Arjona",
+    tour: "Tour 2026",
+    city: "Estadio Banorte, CDMX",
+    dates: ["20 de Diciembre, 2026"],
+    schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria"],
+    image: "./images/Arjona.jpg",
+    price: 665,
+    originalPrice: 699,
+    includes: [
+      "Viaje redondo",
+      "Bebida y Snack",
+      "Coordinador de viaje",
+      "Seguro de viaje",
+      "Gafete Conmemorativo",
+    ],
+    spots: 20,
+  },
 
 ];
 
