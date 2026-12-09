@@ -39,12 +39,12 @@ const codviajes = [
   },
   {
     id: 43,
-    artist: "Atarashii Gakko!        ",
+    artist: "GORILLAZ        ",
     tour: "Tour 2026",
-    city: "Velodromo Olimpico, CDMX",
-    dates: ["8 de Diciembre, 2026"],
+    city: "Palacio de los deportes, CDMX",
+    dates: ["11 de Diciembre, 2026"],
     schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria"],
-    image: "./images/Atara.jpg",
+    image: "./images/Gorillaz.jpg",
     price: 624,
     originalPrice: 665,
     includes: [
@@ -57,7 +57,7 @@ const codviajes = [
     spots: 20,
   },
   {
-    id: 44,
+    id: 7,
     artist: "Ed Sheeran",
     tour: "Tour 2026",
     city: "Palacio de los Deportes, CDMX",
