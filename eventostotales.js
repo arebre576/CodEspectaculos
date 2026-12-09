@@ -1374,20 +1374,19 @@ function sendWhatsApp(codviajeId) {
   const totalPrice = codviaje.price * pasajeros;
   const depositPrice = Math.round(totalPrice * 0.3);
 
-  const mensaje = `🎸 *RESERVA DE VIAJE A CONCIERTO*
+  const mensaje = `*RESERVA DE VIAJE A CONCIERTO*
 
-📋 *Información del Evento:*
+🌸 *Información del Evento:* 🌸
 🎤 Artista: ${codviaje.artist}
-🎭 Tour: ${codviaje.tour}
-📅 Fecha: ${fecha}
-⏰ Horario: ${horario}
+📆 Fecha: ${fecha}
+🕐 Horario y salida: ${horario}
 💰 Precio por persona: $${codviaje.price.toLocaleString()} MXN
 
 👥 *Información de Pasajeros (${pasajeros}):*${pasajerosInfo}
 
 💵 *Total: $${totalPrice.toLocaleString()} MXN*
 
-¡Quiero confirmar mi reserva!`;
+¡Quisiera realizar esta reserva, ¿Me podria compartir sus métodos de pago?`;
 
   // aqui debe ir el númro a mandar, perooo sin el + pq marca eror
   const numeroWhatsApp = "522225485659"; // Ejemplo: 52 (México) + 2381136476
