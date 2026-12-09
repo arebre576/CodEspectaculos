@@ -13,19 +13,14 @@ const defaultConfig = {
 
 const trips = [
    
-  
-  {
-    id: 42,
-    artist: "Bruno Mars",
-    tour: "Tour 2026",
-    city: "Estadio GNP Seguros, CDMX",
-    dates: [
-  
-            "11 de Diciembre, 2026",
-
-    ],
-    schedules: [ "1:30 PM - Parque Juárez", "12:50 PM - Plaza La Noria"],
-    image: "./images/Bruno.jpg",
+   {
+    id: 1,
+    artist: "First Khaotung",
+    tour: "Fanmeeting 2027",
+    city: "Teatro Metropolitan, CDMX",
+    dates: ["08 de Enero, 2027"],
+    schedules: ["11:30 AM - Parque Juárez", "10:50 AM - Plaza La Noria"],
+    image: "./images/FIRST.jpg",
     price: 665,
     originalPrice: 699,
     includes: [
@@ -35,16 +30,16 @@ const trips = [
       "Seguro de viaje",
       "Gafete Conmemorativo",
     ],
-    spots: 20,
+    spots: 17,
   },
   {
-    id: 43,
-    artist: "Atarashii Gakko!        ",
+    id: 2,
+    artist: "Hayley Williams",
     tour: "Tour 2026",
-    city: "Velodromo Olimpico, CDMX",
-    dates: ["8 de Diciembre, 2026"],
+    city: "Auditorio Nacional, CDMX",
+    dates: ["13 de Enero, 2027"],
     schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria"],
-    image: "./images/Atara.jpg",
+    image: "./images/Hayley2.jpg",
     price: 665,
     originalPrice: 699,
     includes: [
@@ -54,36 +49,73 @@ const trips = [
       "Seguro de viaje",
       "Gafete Conmemorativo",
     ],
-    spots: 20,
+    spots: 17,
   },
   {
-    id: 44,
-    artist: "Ed Sheeran",
+    id: 3,
+    artist: "Rebecca Armstrong",
+    tour: "Tour 2027",
+    city: "Auditorio BB, CDMX",
+    dates: ["15 de Enero, 2027"],
+    schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria", "11:30 PM - Parque Juárez", "10:50 AM - Plaza La Noria"],
+    image: "./images/Rebecca.jpg",
+    price: 665,
+    originalPrice: 699,
+    includes: [
+      "Viaje redondo",
+      "Bebida y Snack",
+      "Coordinador de viaje",
+      "Seguro de viaje",
+      "Gafete Conmemorativo",
+    ],
+    spots: 16,
+  },
+  {
+    id: 4,
+    artist: "NSQK",
+    tour: "Tour 2027",
+    city: "Estadio GNP Seguros, CDMX",
+    dates: ["23 de Enero, 2027"],
+    schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria", "11:30 PM - Parque Juárez", "10:50 AM - Plaza La Noria"],
+    image: "./images/NSQK.jpg",
+    price: 665,
+    originalPrice: 699,
+    includes: [
+      "Viaje redondo",
+      "Bebida y Snack",
+      "Coordinador de viaje",
+      "Seguro de viaje",
+      "Gafete Conmemorativo",
+    ],
+    spots: 15,
+  },
+  {
+    id: 5,
+    artist: "Sombr",
+    tour: "Tour 2026",
+    city: "Pepsi Center WTC, CDMX",
+    dates: ["29 de Enero, 2026", "30 de Enero, 2026"],
+    schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria"],
+    image: "./images/Sombr.jpg",
+    price: 665,
+    originalPrice: 699,
+    includes: [
+      "Viaje redondo",
+      "Bebida y Snack",
+      "Coordinador de viaje",
+      "Seguro de viaje",
+      "Gafete Conmemorativo",
+    ],
+    spots: 17,
+  },
+  {
+    id: 6,
+    artist: "Fuerza Regida",
     tour: "Tour 2026",
     city: "Palacio de los Deportes, CDMX",
-    dates: ["11 de Diciembre, 2026"],
-    schedules: ["11:30 AM - Parque Juárez", "10:50 AM - Plaza La Noria", "1:00 PM - Parque Juárez", "12:20 PM - Plaza La Noria"],
-    image: "./images/Ed.jpg",
-    price: 665,
-    originalPrice: 699,
-    includes: [
-      "Viaje redondo",
-      "Bebida y Snack",
-      "Coordinador de viaje",
-      "Seguro de viaje",
-      "Gafete Conmemorativo",
-    ],
-    spots: 20,
-  },
-  
-  {
-    id: 47,
-    artist: "Mana",
-    tour: "Tour 2026",
-    city: "Estadio GNP, CDMX",
-    dates: ["16 de Diciembre, 2026", "17 de Diciembre, 2026"],
+    dates: ["31 de Enero, 2027", "1 de Febrero, 2027", "2 de Febrero, 2027", "3 de Febrero, 2027", "4 de Febrero, 2027", "5 de Febrero, 2027","6 de Febrero, 2027","7 de Febrero, 2027"],
     schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria"],
-    image: "./images/Mana.jpg",
+    image: "./images/Fuerza.jpg",
     price: 665,
     originalPrice: 699,
     includes: [
@@ -95,28 +127,6 @@ const trips = [
     ],
     spots: 20,
   },
-  
-  
-  {
-    id: 50,
-    artist: "Ricardo Arjona",
-    tour: "Tour 2026",
-    city: "Estadio Banorte, CDMX",
-    dates: ["20 de Diciembre, 2026"],
-    schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria"],
-    image: "./images/Arjona.jpg",
-    price: 665,
-    originalPrice: 699,
-    includes: [
-      "Viaje redondo",
-      "Bebida y Snack",
-      "Coordinador de viaje",
-      "Seguro de viaje",
-      "Gafete Conmemorativo",
-    ],
-    spots: 20,
-  },
-
 ];
 
 let cart = [];
