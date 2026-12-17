@@ -14,8 +14,6 @@ const defaultConfig = {
 const codviajes = [
  
  
-
- 
   {
     id: 1004,
     artist: "Mana",
@@ -33,7 +31,7 @@ const codviajes = [
       "Seguro de viaje",
       "Gafete Conmemorativo",
     ],
-    spots: 10,
+    spots: 1,
   },
   
   
@@ -54,7 +52,7 @@ const codviajes = [
       "Seguro de viaje",
       "Gafete Conmemorativo",
     ],
-    spots: 8,
+    spots: 0,
   },
   {
     id: 1006,
@@ -92,7 +90,7 @@ const codviajes = [
       "Seguro de viaje",
       "Gafete Conmemorativo",
     ],
-    spots: 17,
+    spots: 10,
   },
   {
     id: 2,
