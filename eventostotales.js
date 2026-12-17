@@ -22,7 +22,7 @@ const codviajes = [
     dates: [ "17 de Diciembre, 2026"],
     schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria"],
     image: "./images/Mana.jpg",
-    price: 665,
+    price: 699,
     originalPrice: 699,
     includes: [
       "Viaje redondo",
@@ -43,7 +43,7 @@ const codviajes = [
     dates: ["20 de Diciembre, 2026"],
     schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria"],
     image: "./images/Arjona.jpg",
-    price: 665,
+    price: 699,
     originalPrice: 699,
     includes: [
       "Viaje redondo",
