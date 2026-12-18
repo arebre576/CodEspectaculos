@@ -14,46 +14,7 @@ const defaultConfig = {
 const codviajes = [
  
  
-  {
-    id: 1004,
-    artist: "Mana",
-    tour: "Tour 2026",
-    city: "Estadio GNP, CDMX",
-    dates: [ "17 de Diciembre, 2026"],
-    schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria"],
-    image: "./images/Mana.jpg",
-    price: 699,
-    originalPrice: 699,
-    includes: [
-      "Viaje redondo",
-      "Bebida y Snack",
-      "Coordinador de viaje",
-      "Seguro de viaje",
-      "Gafete Conmemorativo",
-    ],
-    spots: 1,
-  },
-  
-  
-  {
-    id: 1005,
-    artist: "Ricardo Arjona",
-    tour: "Tour 2026",
-    city: "Estadio Banorte, CDMX",
-    dates: ["20 de Diciembre, 2026"],
-    schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria"],
-    image: "./images/Arjona.jpg",
-    price: 699,
-    originalPrice: 699,
-    includes: [
-      "Viaje redondo",
-      "Bebida y Snack",
-      "Coordinador de viaje",
-      "Seguro de viaje",
-      "Gafete Conmemorativo",
-    ],
-    spots: 0,
-  },
+
   {
     id: 1006,
     artist: "SUHO",
@@ -62,7 +23,7 @@ const codviajes = [
     dates: ["22 de Diciembre, 2026"],
     schedules: ["11:30 AM - Parque Juárez", "10:50 AM - Plaza La Noria"],
     image: "./images/SUHO.jpg",
-    price: 665,
+    price: 699,
     originalPrice: 699,
     includes: [
       "Viaje redondo",
@@ -71,7 +32,7 @@ const codviajes = [
       "Seguro de viaje",
       "Gafete Conmemorativo",
     ],
-    spots: 10,
+    spots: 5,
   },
   {
     id: 1,
@@ -109,7 +70,7 @@ const codviajes = [
       "Seguro de viaje",
       "Gafete Conmemorativo",
     ],
-    spots: 17,
+    spots: 13,
   },
    {
     id: 200,
