@@ -15,25 +15,7 @@ const codviajes = [
  
  
 
-  {
-    id: 1006,
-    artist: "SUHO",
-    tour: "Tour 2026",
-    city: "La Maraka, CDMX",
-    dates: ["22 de Diciembre, 2026"],
-    schedules: ["11:30 AM - Parque Juárez", "10:50 AM - Plaza La Noria"],
-    image: "./images/SUHO.jpg",
-    price: 699,
-    originalPrice: 699,
-    includes: [
-      "Viaje redondo",
-      "Bebida y Snack",
-      "Coordinador de viaje",
-      "Seguro de viaje",
-      "Gafete Conmemorativo",
-    ],
-    spots: 2,
-  },
+  
   {
     id: 1,
     artist: "First Khaotung",
