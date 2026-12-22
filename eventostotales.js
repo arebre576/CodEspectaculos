@@ -16,25 +16,7 @@ const codviajes = [
  
 
   
-  {
-    id: 1,
-    artist: "First Khaotung",
-    tour: "Fanmeeting 2027",
-    city: "Teatro Metropolitan, CDMX",
-    dates: ["08 de Enero, 2027"],
-    schedules: ["11:30 AM - Parque Juárez", "10:50 AM - Plaza La Noria"],
-    image: "./images/FIRST.jpg",
-    price: 665,
-    originalPrice: 699,
-    includes: [
-      "Viaje redondo",
-      "Bebida y Snack",
-      "Coordinador de viaje",
-      "Seguro de viaje",
-      "Gafete Conmemorativo",
-    ],
-    spots: 2,
-  },
+ 
   {
     id: 2,
     artist: "Hayley Williams",
