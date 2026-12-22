@@ -13,9 +13,7 @@ const defaultConfig = {
 
 const codviajes = [
  
- 
 
-  
  
   {
     id: 2,
