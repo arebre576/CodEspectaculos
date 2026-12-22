@@ -32,7 +32,7 @@ const codviajes = [
       "Seguro de viaje",
       "Gafete Conmemorativo",
     ],
-    spots: 5,
+    spots: 2,
   },
   {
     id: 1,
@@ -51,7 +51,7 @@ const codviajes = [
       "Seguro de viaje",
       "Gafete Conmemorativo",
     ],
-    spots: 10,
+    spots: 2,
   },
   {
     id: 2,
@@ -99,6 +99,25 @@ const codviajes = [
     dates: ["15 de Enero, 2027"],
     schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria", "11:30 PM - Parque Juárez", "10:50 AM - Plaza La Noria"],
     image: "./images/Rebecca.jpg",
+    price: 665,
+    originalPrice: 699,
+    includes: [
+      "Viaje redondo",
+      "Bebida y Snack",
+      "Coordinador de viaje",
+      "Seguro de viaje",
+      "Gafete Conmemorativo",
+    ],
+    spots: 16,
+  },
+   {
+    id: 333,
+    artist: "Omar Courtz",
+    tour: "Tour 2027",
+    city: "Palacio de los Deportes, CDMX",
+    dates: ["15 de Enero, 2027"],
+    schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria", "11:30 PM - Parque Juárez", "10:50 AM - Plaza La Noria"],
+    image: "./images/Omar.jpg",
     price: 665,
     originalPrice: 699,
     includes: [
