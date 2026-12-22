@@ -115,7 +115,7 @@ const codviajes = [
     artist: "Omar Courtz",
     tour: "Tour 2027",
     city: "Palacio de los Deportes, CDMX",
-    dates: ["15 de Enero, 2027"],
+    dates: ["15 de Enero, 2027", "16 de Enero, 2027"],
     schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria", "11:30 PM - Parque Juárez", "10:50 AM - Plaza La Noria"],
     image: "./images/Omar.jpg",
     price: 665,
@@ -500,7 +500,7 @@ const codviajes = [
     city: "Estadio Fray Nano, CDMX",
     dates: ["05 de Marzo, 2027"],
     schedules: ["2:00 PM - Parque Juárez", "1:20 PM - Plaza La Noria"],
-    image: "./images/90s.jpg",
+    image: "./images/90S.jpg",
     price: 665,
     originalPrice: 699,
     includes: [
